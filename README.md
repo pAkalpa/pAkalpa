@@ -173,8 +173,8 @@
 
 ## :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5735](https://github.com/supabase/cli/issues/5735#issuecomment-4859194176) in [supabase/cli](https://github.com/supabase/cli)
-2. ℹ️ Labeled issue [#5735](https://github.com/supabase/cli/issues/5735) in [supabase/cli](https://github.com/supabase/cli)
+1. 💪 Opened PR [#16462](https://github.com/koreader/koreader/pull/16462) in [koreader/koreader](https://github.com/koreader/koreader)
+2. 🗣 Commented on [#15063](https://github.com/koreader/koreader/issues/15063#issuecomment-7262586364) in [koreader/koreader](https://github.com/koreader/koreader)
 3. ❗ Opened issue [#5735](https://github.com/supabase/cli/issues/5735) in [supabase/cli](https://github.com/supabase/cli)
 4. 💪 Opened PR [#5](https://github.com/adunsulag/oe-module-custom-skeleton/pull/5) in [adunsulag/oe-module-custom-skeleton](https://github.com/adunsulag/oe-module-custom-skeleton)
 5. ❌ Merged PR [#621](undefined) in [Ileriayo/markdown-badges](https://github.com/Ileriayo/markdown-badges)

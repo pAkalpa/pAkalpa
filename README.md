@@ -173,11 +173,11 @@
 
 ## :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#16462](https://github.com/koreader/koreader/pull/16462#issuecomment-7278886557) in [koreader/koreader](https://github.com/koreader/koreader)
-2. 🗣 Commented on [#16462](https://github.com/koreader/koreader/pull/16462#issuecomment-7273272187) in [koreader/koreader](https://github.com/koreader/koreader)
-3. 🗣 Commented on [#16462](https://github.com/koreader/koreader/pull/16462#issuecomment-7272277278) in [koreader/koreader](https://github.com/koreader/koreader)
-4. 💪 Opened PR [#16462](https://github.com/koreader/koreader/pull/16462) in [koreader/koreader](https://github.com/koreader/koreader)
-5. 🗣 Commented on [#15063](https://github.com/koreader/koreader/issues/15063#issuecomment-7262586364) in [koreader/koreader](https://github.com/koreader/koreader)
+1. 🗣 Commented on [#16462](https://github.com/koreader/koreader/pull/16462#issuecomment-7309300252) in [koreader/koreader](https://github.com/koreader/koreader)
+2. 🗣 Commented on [#16462](https://github.com/koreader/koreader/pull/16462#issuecomment-7278886557) in [koreader/koreader](https://github.com/koreader/koreader)
+3. 🗣 Commented on [#16462](https://github.com/koreader/koreader/pull/16462#issuecomment-7273272187) in [koreader/koreader](https://github.com/koreader/koreader)
+4. 🗣 Commented on [#16462](https://github.com/koreader/koreader/pull/16462#issuecomment-7272277278) in [koreader/koreader](https://github.com/koreader/koreader)
+5. 💪 Opened PR [#16462](https://github.com/koreader/koreader/pull/16462) in [koreader/koreader](https://github.com/koreader/koreader)
 <!--END_SECTION:activity-->
 
 ## &#x1f4c8; My GitHub Stats
